@@ -1,0 +1,7 @@
+mcp>=1.12
+langgraph>=1.1
+langchain>=1.2
+langgraph-checkpoint-sqlite>=3.0
+tenacity>=9
+pytest>=8
+Pillow>=10

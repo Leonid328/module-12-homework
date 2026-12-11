@@ -1,0 +1,4 @@
+thread=py-1 checkpoint_messages=0 next=()
+tool=list_directory args={'path': '.'}
+paused next=('model',)
+done next=('model',)

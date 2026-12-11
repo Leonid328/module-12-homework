@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.sqlite
+*.sqlite-journal
+.venv/
+logs/claude-mcp.json
+summaries/idempotent-check.md

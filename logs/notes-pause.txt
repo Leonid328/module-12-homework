@@ -1,0 +1,4 @@
+thread=notes-1 checkpoint_messages=0 next=()
+tool=search_notes args={'query': 'MCP'}
+paused next=('model',)
+done next=('model',)
